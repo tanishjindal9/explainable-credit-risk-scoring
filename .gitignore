@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+risk-scoring-env/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Raw/processed data
+data/raw/*.csv
+data/processed/*.csv
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional notebook checkpoints
+.ipynb_checkpoints/
